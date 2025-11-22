@@ -1,0 +1,37 @@
+{
+  "name": "whatsapp-crm-dataset-generator",
+  "version": "0.1.0",
+  "description": "Synthetic WhatsApp-style sales conversations dataset generator",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "author": "Suissa",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/suissa/whatsapp-crm-dataset-generator"
+  },
+  "homepage": "https://github.com/suissa/whatsapp-crm-dataset-generator",
+  "bugs": {
+    "url": "https://github.com/suissa/whatsapp-crm-dataset-generator/issues"
+  },
+  "keywords": [
+    "whatsapp",
+    "crm",
+    "dataset",
+    "generator",
+    "synthetic",
+    "ollama"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "echo \"no lint configured\"",
+    "test": "echo \"no tests yet\""
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "undici": "^7.16.0"
+  }
+}

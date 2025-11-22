@@ -1,0 +1,484 @@
+{
+  "agents": [
+    {
+      "agent_id": "agt_001",
+      "name": "João Pedro Silva",
+      "style": "agressivo",
+      "experience_level": "pleno",
+      "discount_power": 0.1,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_002",
+      "name": "Maria Fernanda Oliveira",
+      "style": "agressivo",
+      "experience_level": "pleno",
+      "discount_power": 0.2,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_003",
+      "name": "Carlos Eduardo Santos",
+      "style": "agressivo",
+      "experience_level": "pleno",
+      "discount_power": 0.3,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_004",
+      "name": "Ana Paula Costa",
+      "style": "agressivo",
+      "experience_level": "pleno",
+      "discount_power": 0.4,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_005",
+      "name": "Pedro Henrique Lima",
+      "style": "agressivo",
+      "experience_level": "pleno",
+      "discount_power": 0.5,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_006",
+      "name": "Juliana Moreira",
+      "style": "agressivo",
+      "experience_level": "pleno",
+      "discount_power": 0.6,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_007",
+      "name": "Ricardo Almeida",
+      "style": "agressivo",
+      "experience_level": "pleno",
+      "discount_power": 0.7,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_008",
+      "name": "Fernanda Rocha",
+      "style": "agressivo",
+      "experience_level": "pleno",
+      "discount_power": 0.8,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_009",
+      "name": "Lucas Barbosa",
+      "style": "agressivo",
+      "experience_level": "pleno",
+      "discount_power": 0.9,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_010",
+      "name": "Patrícia Nunes",
+      "style": "agressivo",
+      "experience_level": "pleno",
+      "discount_power": 1,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_011",
+      "name": "Thiago Mendes",
+      "style": "consultivo",
+      "experience_level": "pleno",
+      "discount_power": 0.1,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_012",
+      "name": "Camila Ferreira",
+      "style": "consultivo",
+      "experience_level": "pleno",
+      "discount_power": 0.2,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_013",
+      "name": "Rafael Souza",
+      "style": "consultivo",
+      "experience_level": "pleno",
+      "discount_power": 0.3,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_014",
+      "name": "Letícia Pereira",
+      "style": "consultivo",
+      "experience_level": "pleno",
+      "discount_power": 0.4,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_015",
+      "name": "Gustavo Carvalho",
+      "style": "consultivo",
+      "experience_level": "pleno",
+      "discount_power": 0.5,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_016",
+      "name": "Bruna Martins",
+      "style": "consultivo",
+      "experience_level": "pleno",
+      "discount_power": 0.6,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_017",
+      "name": "Diego Fonseca",
+      "style": "consultivo",
+      "experience_level": "pleno",
+      "discount_power": 0.7,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_018",
+      "name": "Aline Ribeiro",
+      "style": "consultivo",
+      "experience_level": "pleno",
+      "discount_power": 0.8,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_019",
+      "name": "Felipe Castro",
+      "style": "consultivo",
+      "experience_level": "pleno",
+      "discount_power": 0.9,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_020",
+      "name": "Vanessa Pinto",
+      "style": "consultivo",
+      "experience_level": "pleno",
+      "discount_power": 1,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_021",
+      "name": "Marcelo Vieira",
+      "style": "amigavel",
+      "experience_level": "pleno",
+      "discount_power": 0.1,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_022",
+      "name": "Roberta Dias",
+      "style": "amigavel",
+      "experience_level": "pleno",
+      "discount_power": 0.2,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_023",
+      "name": "André Lopes",
+      "style": "amigavel",
+      "experience_level": "pleno",
+      "discount_power": 0.3,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_024",
+      "name": "Daniela Silva",
+      "style": "amigavel",
+      "experience_level": "pleno",
+      "discount_power": 0.4,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_025",
+      "name": "Eduardo Gomes",
+      "style": "amigavel",
+      "experience_level": "pleno",
+      "discount_power": 0.5,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_026",
+      "name": "Larissa Bento",
+      "style": "amigavel",
+      "experience_level": "pleno",
+      "discount_power": 0.6,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_027",
+      "name": "Fabiano Torres",
+      "style": "amigavel",
+      "experience_level": "pleno",
+      "discount_power": 0.7,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_028",
+      "name": "Simone Andrade",
+      "style": "amigavel",
+      "experience_level": "pleno",
+      "discount_power": 0.8,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_029",
+      "name": "Renato Cruz",
+      "style": "amigavel",
+      "experience_level": "pleno",
+      "discount_power": 0.9,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_030",
+      "name": "Jéssica Ramos",
+      "style": "amigavel",
+      "experience_level": "pleno",
+      "discount_power": 1,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_031",
+      "name": "Victor Hugo",
+      "style": "robotico",
+      "experience_level": "pleno",
+      "discount_power": 0.1,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_032",
+      "name": "Natália Prado",
+      "style": "robotico",
+      "experience_level": "pleno",
+      "discount_power": 0.2,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_033",
+      "name": "Leonardo Azevedo",
+      "style": "robotico",
+      "experience_level": "pleno",
+      "discount_power": 0.3,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_034",
+      "name": "Gabriela Duarte",
+      "style": "robotico",
+      "experience_level": "pleno",
+      "discount_power": 0.4,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_035",
+      "name": "Sergio Batista",
+      "style": "robotico",
+      "experience_level": "pleno",
+      "discount_power": 0.5,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_036",
+      "name": "Monique Lima",
+      "style": "robotico",
+      "experience_level": "pleno",
+      "discount_power": 0.6,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_037",
+      "name": "Renato Costa",
+      "style": "robotico",
+      "experience_level": "pleno",
+      "discount_power": 0.7,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_038",
+      "name": "Isabela Moura",
+      "style": "robotico",
+      "experience_level": "pleno",
+      "discount_power": 0.8,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_039",
+      "name": "Claudio Ferreira",
+      "style": "robotico",
+      "experience_level": "pleno",
+      "discount_power": 0.9,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    },
+    {
+      "agent_id": "agt_040",
+      "name": "Tatiana Rodrigues",
+      "style": "robotico",
+      "experience_level": "pleno",
+      "discount_power": 1,
+      "script_adherence": 0.5,
+      "avg_response_speed_s": 600,
+      "channel_specialization": [
+        "whatsapp"
+      ]
+    }
+  ]
+}
